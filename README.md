@@ -22,6 +22,7 @@ This project is an interactive Power BI dashboard used to analyze bank transacti
 
 ## Dashboard
 The dashboard provides an interactive visualization of bank transaction data and helps identify fraud patterns and transaction trends.
+![Bank Fraud Detection Dashboard](BANK_FRAUD_DETECTION_DASHBOARD.png)
 
 ## Project File
 BANK_FRAUD_DETECTION.pbix
